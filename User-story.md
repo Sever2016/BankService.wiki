@@ -1,0 +1,12 @@
+# Функциональные Требования
+1. Пользователь может получить список персональных рекомендаций с помощью Rest API
+2. Пользователь может получить список персональных рекомендаций с помощью Telegram бота
+3. Менеджер может изменять динамические правила
+4. Менеджер может посмотреть статистику срабатываний правила
+
+# Нефункциональные требования
+1. Система может сбрасывать кеш
+2. Система может получить версию приложения
+
+# Диаграмма
+![](https://img.plantuml.biz/plantuml/png/fPFFIW9H5CRt0_CE5rUrK72qRTZ2HGiXAbVXOgZ1HIgX1WCHgD4_Ydo0WX1VGCt9KLDVuTmtwZjt_kIO4D9cvfvpllFTtprp9rEhczNwPRcaQ_cQLHLcJUHrBMTMpA8NvNGjQzisBxEshkdQXNbwZgA8qJlDQIgVQOJtW7goHGx7iaaJSiaHD4HYB9ie3CYLxPYuqhKjl-r6tgCwKqBPm7A2z9TA3U5rXy9uM-4S9JVh4h8fQA7oS_a8dXTnQDNgOkzWFp1C_D_os2fPnQfP5jH7haMzqDlGjUleeDwKcmE_Jt9auwy1TMa1a1voqv0CKXVB7WXS1lOz48bGxKAl13wAmMOTK8_u985HH1qelO5qbMvfq_LQvViA3WPdgWz10m0vyZRI4ZQarBHHc4F58sp9Xb3TV6a27vo7azpUvu9yubl5ABAz7YNrQz8Ttyt1DZCOR709KVQ-ZHlCbBUQyoVp6FnDqzvK-zvn1B0T-H0YxVX8UH6Fxtft5myLdAYBLrX960MMvtovmLKZ21B9QBXIJVtqfTWaQ_jHUcaDe8nLESCV_Wq0)
